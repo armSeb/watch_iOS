@@ -12,3 +12,4 @@ tool/site/sessions/*
 tool/site/devices/*
 tool/site/log/*
 tool/emulator/*
+venv
